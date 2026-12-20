@@ -1,0 +1,14 @@
+{
+  "ride": {"id":"R42","owner":"rider1","scooter":"S7","state":"active","amountRub":84,"rubPerMinute":6,"available":false},
+  "pilot":{"district":"D1","model":"M1","enabled":true},
+  "scooter":{"id":"S7","district":"D1","model":"M1","stationary":true},
+  "map":{"parking":"P3","gps":"inside","nearest":"P3","blocked":false},
+  "checkedAt":"12:00:00",
+  "neighbors":[
+    {"id":"S8","parking":"P3","verified":true,"moved":false,"meters":2,"measuredAt":"11:59:59"},
+    {"id":"S9","parking":"P3","verified":true,"moved":false,"meters":3,"measuredAt":"11:59:59"}
+  ],
+  "mockDecision":"inside",
+  "responseMs":2000,
+  "billing":"ok"
+}
